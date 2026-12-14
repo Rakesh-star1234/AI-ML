@@ -12,3 +12,4 @@ for number in numbers:
 smallest = min(even_numbers)
 
 print(smallest)
+     
