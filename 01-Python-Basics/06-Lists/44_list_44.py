@@ -9,3 +9,4 @@ unique_numbers.sort()
 second_smallest = unique_numbers[1]
 
 print("Second Smallest Element:", second_smallest)
+  
